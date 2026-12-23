@@ -1,0 +1,27 @@
+{
+  "format_version": 1,
+  "input_file": "/mnt/c/Users/iliap/OneDrive/Рабочий стол/python/алгосы/курсовая/data/model_seed42/observations.csv",
+  "title": "Модельные данные: Каплан–Мейер",
+  "time_unit": "условные единицы",
+  "n": 50,
+  "n_failures": 28,
+  "n_censored": 22,
+  "censoring_fraction": 0.44,
+  "observation_end": 18.379702641444624,
+  "requested_method": "auto",
+  "method": "normal",
+  "confidence_level": 0.95,
+  "df": null,
+  "quantile": 1.959963984540054,
+  "median": 4.170867063118166,
+  "median_status": "Определяется",
+  "rmst": 7.515359441627763,
+  "tau": 18.379702641444624,
+  "interval_available_count": 27,
+  "interval_unavailable_count": 1,
+  "warnings": [
+    "Все интервалы приближённые и поточечные, не одновременные полосы.",
+    "При n_i=d_i дисперсия 0 — вычислительное соглашение; формула Гринвуда вырождается.",
+    "Граничные или недоступные интервалы отмечены статусом; их границы отсутствуют (NaN)."
+  ]
+}

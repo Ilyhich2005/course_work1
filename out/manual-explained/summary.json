@@ -1,0 +1,27 @@
+{
+  "format_version": 1,
+  "input_file": "/mnt/c/Users/iliap/OneDrive/Рабочий стол/python/алгосы/курсовая/data/manual.csv",
+  "title": "Оценка Каплана–Мейера",
+  "time_unit": "условные единицы",
+  "n": 5,
+  "n_failures": 4,
+  "n_censored": 1,
+  "censoring_fraction": 0.2,
+  "observation_end": 5.0,
+  "requested_method": "loglog",
+  "method": "loglog",
+  "confidence_level": 0.95,
+  "df": null,
+  "quantile": 1.959963984540054,
+  "median": 4.0,
+  "median_status": "Определяется",
+  "rmst": 3.3,
+  "tau": 5.0,
+  "interval_available_count": 3,
+  "interval_unavailable_count": 1,
+  "warnings": [
+    "Все интервалы приближённые и поточечные, не одновременные полосы.",
+    "При n_i=d_i дисперсия 0 — вычислительное соглашение; формула Гринвуда вырождается.",
+    "Граничные или недоступные интервалы отмечены статусом; их границы отсутствуют (NaN)."
+  ]
+}

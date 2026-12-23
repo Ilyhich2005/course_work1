@@ -1,0 +1,117 @@
+{
+  "method": "adjusted-observed",
+  "source": "Kaplan–Meier (1958), §4.1, с. 472, (4b)",
+  "implementation": "src/life_table.py",
+  "implementation_sha256": "af8c860b88768b3bfff19e68b42a980dca94e68d5fde798290034a9502e7ccf4",
+  "intervals": "(left,right]",
+  "warnings": [
+    "Сетки 5/10 интервалов — рабочая чувствительность, не окончательная предметная группировка.",
+    "Половинная поправка цензурирования приближённа, включая потери у правого конца интервала.",
+    "Это расчётные таблицы, не входные CSV и не опубликованный числовой эталон.",
+    "Внутриинтервальная интерполяция и интервалы точности не заданы."
+  ],
+  "runs": [
+    {
+      "dataset": "manual",
+      "n_intervals": 2,
+      "input": "data/manual.csv",
+      "input_sha256": "1b6e25a925b326821a3a9a0520ec5450cd7029daeadd4b8ba1a5f5f53f3c80cf",
+      "edges": [
+        0.0,
+        3.0,
+        5.0
+      ],
+      "n": 5,
+      "n_events": 4,
+      "n_censored": 1,
+      "survival_end": 0.0,
+      "table": "manual-2/table.csv"
+    },
+    {
+      "dataset": "genfan",
+      "n_intervals": 5,
+      "input": "data/real/genfan/observations.csv",
+      "input_sha256": "4af5f174265b85a0c9efb17911f228917644455176a7e3c2c37f7c237f683551",
+      "edges": [
+        0.0,
+        2300.0,
+        4600.0,
+        6900.0,
+        9200.0,
+        11500.0
+      ],
+      "n": 70,
+      "n_events": 12,
+      "n_censored": 58,
+      "survival_end": 0.7335253647214854,
+      "table": "genfan-5/table.csv"
+    },
+    {
+      "dataset": "genfan",
+      "n_intervals": 10,
+      "input": "data/real/genfan/observations.csv",
+      "input_sha256": "4af5f174265b85a0c9efb17911f228917644455176a7e3c2c37f7c237f683551",
+      "edges": [
+        0.0,
+        1150.0,
+        2300.0,
+        3450.0,
+        4600.0,
+        5750.0,
+        6900.0,
+        8050.0,
+        9200.0,
+        10350.0,
+        11500.0
+      ],
+      "n": 70,
+      "n_events": 12,
+      "n_censored": 58,
+      "survival_end": 0.7251425248646114,
+      "table": "genfan-10/table.csv"
+    },
+    {
+      "dataset": "tongue_diploid",
+      "n_intervals": 5,
+      "input": "data/real/tongue_diploid/observations.csv",
+      "input_sha256": "92787762d36ac28c33c6d4075ffbecc12b4824f913fefb975a71c51e60ebcc6e",
+      "edges": [
+        0.0,
+        46.2,
+        92.4,
+        138.60000000000002,
+        184.8,
+        231.0
+      ],
+      "n": 28,
+      "n_events": 22,
+      "n_censored": 6,
+      "survival_end": 0.10309090909090911,
+      "table": "tongue_diploid-5/table.csv"
+    },
+    {
+      "dataset": "tongue_diploid",
+      "n_intervals": 10,
+      "input": "data/real/tongue_diploid/observations.csv",
+      "input_sha256": "92787762d36ac28c33c6d4075ffbecc12b4824f913fefb975a71c51e60ebcc6e",
+      "edges": [
+        0.0,
+        23.1,
+        46.2,
+        69.30000000000001,
+        92.4,
+        115.5,
+        138.60000000000002,
+        161.70000000000002,
+        184.8,
+        207.9,
+        231.0
+      ],
+      "n": 28,
+      "n_events": 22,
+      "n_censored": 6,
+      "survival_end": 0.0998566844919786,
+      "table": "tongue_diploid-10/table.csv"
+    }
+  ]
+}

@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Проект содержания курсовой по методу Каплана–Мейера для согласования на консультации.">
+<title>Проект содержания курсовой — на согласование</title>
+<style>
+:root { --ink:#172b3a; --muted:#526575; --accent:#185d71; --line:#d5e0e5; --soft:#edf5f7; }
+* { box-sizing:border-box; }
+body { margin:0; background:#e8edf0; color:var(--ink); font:15px/1.5 "Segoe UI",Arial,sans-serif; }
+.toolbar { max-width:210mm; margin:20px auto 12px; display:flex; align-items:center; justify-content:space-between; gap:16px; padding:0 12px; }
+.toolbar p { margin:0; font-size:13px; color:var(--muted); }
+button { border:0; border-radius:7px; background:var(--accent); color:white; padding:11px 16px; font:inherit; cursor:pointer; white-space:nowrap; }
+button:focus-visible { outline:3px solid #b27619; outline-offset:3px; }
+.page { max-width:210mm; margin:0 auto 22px; padding:15mm 17mm; background:#fff; box-shadow:0 3px 20px #1e34431a; }
+.eyebrow { margin:0 0 7px; color:var(--accent); font-size:11px; font-weight:700; letter-spacing:.12em; text-transform:uppercase; }
+h1 { margin:0 0 10px; font-size:27px; line-height:1.15; }
+.topic { margin:0; font-size:14px; line-height:1.45; }
+.status { margin:14px 0 16px; padding:9px 12px; background:var(--soft); border-left:3px solid var(--accent); font-size:12px; }
+h2 { margin:0 0 16px; font-size:24px; line-height:1.2; }
+h3 { font-size:16px; margin:20px 0 8px; }
+p { margin:9px 0; }
+.contents { font-size:14px; line-height:1.35; }
+.chapter { margin:12px 0 0; }
+.chapter-title { margin:0 0 5px; font-weight:700; }
+.subsections { list-style:none; padding:0 0 0 18px; margin:0; }
+.subsections li { margin:3px 0; }
+.unnumbered { font-weight:700; margin:12px 0 0; }
+.footnote { margin-top:16px; padding-top:9px; border-top:1px solid var(--line); font-size:11px; color:var(--muted); }
+.note { padding:12px 15px; background:var(--soft); border-left:3px solid var(--accent); }
+.small { font-size:12px; color:var(--muted); }
+table { width:100%; border-collapse:collapse; margin:12px 0; font-size:13px; }
+th,td { padding:7px 9px; border-bottom:1px solid var(--line); text-align:left; vertical-align:top; }
+th { background:var(--soft); }
+th:last-child,td:last-child { text-align:right; white-space:nowrap; }
+ul,ol { padding-left:21px; }
+.questions li { margin:9px 0; }
+.answer { min-height:30px; border-bottom:1px dashed #a8bac5; margin:5px 0 14px; }
+footer { margin-top:20px; padding-top:10px; border-top:1px solid var(--line); color:var(--muted); font-size:11px; }
+@media (max-width:650px) {
+  .page { padding:24px 20px; margin:0 10px 16px; }
+  .toolbar { flex-direction:column; align-items:flex-start; margin:16px 10px; }
+  h1 { font-size:24px; }
+  .contents { font-size:14px; }
+}
+@media print {
+  @page { size:A4; margin:14mm 16mm; }
+  body { background:white; font:10pt/1.35 Arial,sans-serif; }
+  .toolbar { display:none; }
+  .page { max-width:none; margin:0; padding:0; box-shadow:none; break-after:page; }
+  .page:last-child { break-after:auto; }
+  .eyebrow { font-size:8pt; }
+  h1 { font-size:19pt; }
+  h2 { font-size:18pt; }
+  h3 { font-size:11pt; margin-top:12px; }
+  .topic { font-size:10pt; }
+  .status { font-size:8.5pt; margin:10px 0 12px; padding:7px 10px; }
+  .contents { font-size:10pt; line-height:1.25; }
+  .chapter { margin-top:9px; }
+  .subsections li { margin:2px 0; }
+  .unnumbered { margin-top:9px; }
+  .footnote,footer { font-size:8pt; }
+  table { font-size:9pt; }
+  th,td { padding:5px 7px; }
+  .small { font-size:8.5pt; }
+  h2,h3,.chapter-title { break-after:avoid; }
+  .chapter,.note,tr,.questions li { break-inside:avoid; }
+  .note { padding:9px 12px; }
+}
+</style>
+</head>
+<body>
+<div class="toolbar">
+<p>Оглавление — на первом листе, пояснения и вопросы — на втором.<br>Работает без интернета; можно отправить один HTML-файл.</p>
+<button type="button" onclick="window.print()">Печать / сохранить в PDF</button>
+</div>
+<main>
+<section class="page" aria-labelledby="contents-title">
+<p class="eyebrow">Статистический анализ надёжности · проект для консультации</p>
+<h1 id="contents-title">Содержание курсовой работы</h1>
+<p class="topic"><strong>Тема:</strong> «Построение функции выживания, оценка параметров и доверительных интервалов методом Каплана–Мейера при наличии цензурированных данных».</p>
+<div class="status"><strong>На согласование.</strong> Предлагаемая структура с акцентом на обоснование Каплана–Мейера и оценку точности по Гринвуду. Это план будущего текста, а не содержание уже написанного отчёта.</div>
+<div class="contents">
+<p class="unnumbered">Введение</p>
+<div class="chapter">
+<p class="chapter-title">1. Цензурированные данные в задачах надёжности</p>
+<ul class="subsections">
+<li>1.1. Время до отказа и функция выживания</li>
+<li>1.2. Правое цензурирование и схема наблюдения</li>
+<li>1.3. Независимое цензурирование: предпосылки и ограничения</li>
+<li>1.4. Потеря информации при игнорировании цензурирования</li>
+</ul>
+</div>
+<div class="chapter">
+<p class="chapter-title">2. Построение и обоснование оценки Каплана–Мейера</p>
+<ul class="subsections">
+<li>2.1. Постановка задачи в оригинальной работе Каплана и Мейера</li>
+<li>2.2. Множества риска и условные вероятности выживания</li>
+<li>2.3. Вывод произведения условных вероятностей</li>
+<li>2.4. Обоснование методом максимального правдоподобия</li>
+<li>2.5. Совпадающие времена отказов и цензурирования</li>
+<li>2.6. Связь с эмпирической функцией и ограничения хвоста оценки</li>
+<li>2.7. Пошаговый ручной пример расчёта</li>
+</ul>
+</div>
+<div class="chapter">
+<p class="chapter-title">3. Оценка точности: формула Гринвуда и доверительные интервалы</p>
+<ul class="subsections">
+<li>3.1. Приближённый вывод формулы Гринвуда</li>
+<li>3.2. Оценка дисперсии и стандартной ошибки</li>
+<li>3.3. Линейные поточечные интервалы: нормальный и t-вариант</li>
+<li>3.4. Логарифмически-логарифмический интервал</li>
+<li>3.5. Граничные случаи и ограничения интервального оценивания</li>
+</ul>
+</div>
+<div class="chapter">
+<p class="chapter-title">4. Другие подходы к учёту правого цензурирования</p>
+<ul class="subsections">
+<li>4.1. Нельсон–Аален: от накопленного риска к функции выживания</li>
+<li>4.2. Метод таблиц жизни и влияние группировки наблюдений</li>
+<li>4.3. Распределение Вейбулла: цензурированное правдоподобие</li>
+<li>4.4. Предпосылки методов и условия корректного сравнения</li>
+</ul>
+</div>
+<div class="chapter">
+<p class="chapter-title">5. Программная реализация и анализ реальных данных</p>
+<ul class="subsections">
+<li>5.1. Источники, описание и подготовка данных</li>
+<li>5.2. Алгоритмы, расчётные таблицы и воспроизводимость</li>
+<li>5.3. Проверка на ручном и опубликованном примерах</li>
+<li>5.4. Анализ данных испытаний вентиляторов genfan</li>
+<li>5.5. Дополнительный пример: группа tongue, type = 2</li>
+<li>5.6. Сравнение кривых, чувствительность таблиц жизни и ограничения</li>
+</ul>
+</div>
+<p class="unnumbered">Заключение</p>
+<p class="unnumbered">Список использованных источников</p>
+<p class="unnumbered">Приложения: дополнительные расчётные таблицы и листинги программы</p>
+</div>
+<p class="footnote">Номера страниц будут проставлены после написания и вёрстки. Планируемый основной текст — около 32 страниц, без списка источников и приложений. Детали структуры и состав сравнения предлагаются к согласованию.</p>
+</section>
+
+<section class="page" aria-labelledby="discussion-title">
+<p class="eyebrow">К обсуждению на консультации</p>
+<h2 id="discussion-title">Логика структуры и вопросы</h2>
+<div class="note"><strong>Основная линия работы:</strong> как из неполных наблюдений получить оценку выживания, почему произведение Каплана–Мейера обоснованно и как оценить его точность. Сравнение с другими подходами дополняет эту линию, а не заменяет её.</div>
+<h3>Предлагаемое распределение объёма</h3>
+<table>
+<thead><tr><th scope="col">Часть работы</th><th scope="col">Ориентир, стр.</th></tr></thead>
+<tbody>
+<tr><td>Введение: актуальность, цель и задачи</td><td>2</td></tr>
+<tr><td>1. Цензурированные данные и предпосылки</td><td>4</td></tr>
+<tr><td>2. Построение и обоснование Каплана–Мейера</td><td>8</td></tr>
+<tr><td>3. Гринвуд и доверительные интервалы</td><td>4</td></tr>
+<tr><td>4. Другие подходы к учёту цензурирования</td><td>4</td></tr>
+<tr><td>5. Реализация и разбор реальных данных</td><td>8</td></tr>
+<tr><td>Заключение</td><td>2</td></tr>
+<tr><th scope="row">Основной текст, без литературы и приложений</th><td><strong>≈ 32</strong></td></tr>
+</tbody>
+</table>
+<p class="small">Это ориентиры, не жёсткие квоты: объём разделов можно перераспределить по результатам обсуждения. Листинги не используются для набора обязательных 30 страниц.</p>
+<h3>Что предполагается показать в практической части</h3>
+<p><strong>Основной пример — genfan:</strong> 70 вентиляторов, 12 отказов и 58 цензурирований, время в часах. <strong>Дополнительный — tongue, type = 2:</strong> 28 пациентов, 22 события и 6 цензурирований, время в неделях; событие — смерть.</p>
+<p>Для каждого набора — отдельные расчётные таблицы и графики на общем для методов горизонте. Сетки таблиц жизни из 5 и 10 интервалов используются для показа чувствительности к группировке, а не как окончательное предметное правило.</p>
+<p class="small">Вычислительная часть реализована, но основной текст ещё не написан. Есть ручной расчёт и независимый числовой пример из статьи Kaplan–Meier (1958). Полное литературное обоснование интервалов, первичные описания реальных наборов и отдельный опубликованный числовой контроль таблиц жизни ещё требуют сверки. Близость кривых не объявляется доказательством точности.</p>
+<h3>Что нужно согласовать</h3>
+<ol class="questions">
+<li><strong>Подходит ли структура и распределение акцентов?</strong> Достаточно ли глубины глав о Каплане–Мейере и Гринвуде, какие пункты объединить или углубить?</li>
+<li><strong>Достаточен ли состав сравнения?</strong> Оставить Нельсона–Аалена, таблицы жизни и Вейбулл? Что именно подразумевалось под МНК — нужно ли включать отдельную постановку?</li>
+<li><strong>Подходят ли данные?</strong> Можно ли оставить genfan основным техническим примером, а медицинскую группу tongue — дополнительной иллюстрацией?</li>
+<li><strong>Как уточнить интервальное оценивание?</strong> Нужна точная рекомендация для t-интервала: что брать за n, какой порог и степени свободы; как представлять граничные случаи?</li>
+</ol>
+<h3>Замечания преподавателя</h3>
+<div class="answer" aria-label="Место для печатных замечаний"></div>
+<div class="answer" aria-hidden="true"></div>
+<footer>Рабочий проект структуры после консультации. Содержание не утверждено преподавателем; названия подразделов и состав практики могут уточняться. Страница автономная: без внешних шрифтов, изображений и библиотек.</footer>
+</section>
+</main>
+</body>
+</html>

@@ -1,0 +1,30 @@
+{
+  "dataset": "genfan",
+  "kind": "Опубликованные реальные данные; локальная копия из Rdatasets",
+  "source_url": "https://vincentarelbundock.github.io/Rdatasets/csv/survival/genfan.csv",
+  "documentation_url": "https://stat.ethz.ch/R-manual/R-devel/library/survival/html/reliability.html",
+  "reference": "Meeker and Escobar. Statistical Methods for Reliability Data (1998); ссылка из документации survival.",
+  "source_access_date": "2026-11-16",
+  "raw_file": "raw/source.csv",
+  "raw_sha256": "6e51ce0cf04c175c457c897ba537c2fd3b40923c870fde7762555ddcb3d4ea3a",
+  "observations_sha256": "4af5f174265b85a0c9efb17911f228917644455176a7e3c2c37f7c237f683551",
+  "source_n": 70,
+  "selection": "Все 70 наблюдений; без отбора по времени или статусу.",
+  "source_event_column": "status",
+  "source_event_coding": "1 — событие, 0 — правое цензурирование",
+  "transformation": "time=hours; censored=1-status; стабильная сортировка по времени без округления",
+  "project_coding": "0 — событие (отказ), 1 — правое цензурирование",
+  "event": "Отказ вентилятора дизельного двигателя",
+  "time_unit": "часы",
+  "n": 70,
+  "n_events": 12,
+  "n_censored": 58,
+  "censoring_fraction": 0.8285714285714286,
+  "observation_end": 11500.0,
+  "package_license": "survival: LGPL (>=2), по DESCRIPTION; отдельные права на первичные данные не установлены.",
+  "limitations": [
+    "Независимость/неинформативность цензурирования принята для расчёта, но не доказана документацией набора.",
+    "Первичная публикация и опубликованные KM/Гринвуд именно для этого набора полностью не сверены.",
+    "Пакетная лицензия не объявляется отдельным разрешением правообладателя первичных данных."
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "kind": "Один связанный модельный опыт, не исследование покрытия",
+  "n": 20,
+  "seed": 42,
+  "failure_scale": 10.0,
+  "censoring_scales": [
+    40.0,
+    14.0,
+    4.0
+  ],
+  "shared_failure_times": true,
+  "shared_unit_censoring_times": true,
+  "tau": 5.0,
+  "reference_time": 2.0,
+  "confidence_level": 0.95,
+  "methods": [
+    "student",
+    "normal",
+    "loglog"
+  ],
+  "numpy_version": "2.5.4",
+  "notes": [
+    "T общие; C=scale*E, где E независимо от T и общее для сценариев.",
+    "RMST сравнивается при общем tau; границы ДИ — при общем reference_time.",
+    "Стьюдент: рабочее правило df=n-1 требует подтверждения.",
+    "Не следует ожидать монотонного изменения ширины ДИ или медианы в одном опыте."
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "format_version": 1,
+  "input_file": "/mnt/c/Users/iliap/OneDrive/Рабочий стол/python/алгосы/курсовая/data/real/tongue_diploid/observations.csv",
+  "title": "Опухоли языка, диплоидная группа: Каплан–Мейер",
+  "time_unit": "недели",
+  "n": 28,
+  "n_failures": 22,
+  "n_censored": 6,
+  "censoring_fraction": 0.21428571428571427,
+  "observation_end": 231.0,
+  "requested_method": "loglog",
+  "method": "loglog",
+  "confidence_level": 0.95,
+  "df": null,
+  "quantile": 1.959963984540054,
+  "median": 42.0,
+  "median_status": "Определяется",
+  "rmst": 72.68729591836734,
+  "tau": 231.0,
+  "interval_available_count": 20,
+  "interval_unavailable_count": 0,
+  "warnings": [
+    "Все интервалы приближённые и поточечные, не одновременные полосы."
+  ]
+}

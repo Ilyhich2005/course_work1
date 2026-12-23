@@ -1,0 +1,30 @@
+{
+  "dataset": "tongue_diploid",
+  "kind": "Опубликованные реальные данные; локальная копия из Rdatasets",
+  "source_url": "https://vincentarelbundock.github.io/Rdatasets/csv/KMsurv/tongue.csv",
+  "documentation_url": "https://vincentarelbundock.github.io/Rdatasets/doc/KMsurv/tongue.html",
+  "reference": "Klein and Moeschberger (1997), §1.11; Sickle-Santanello et al., Cytometry 9 (1988), 594–599; ссылки из документации KMsurv.",
+  "source_access_date": "2026-11-16",
+  "raw_file": "raw/source.csv",
+  "raw_sha256": "38950e1cd853e1fd390555620657edfc2b8ef87717e9feb12e5066f645563b85",
+  "observations_sha256": "92787762d36ac28c33c6d4075ffbecc12b4824f913fefb975a71c51e60ebcc6e",
+  "source_n": 80,
+  "selection": "Все наблюдения type=2 (диплоидные опухоли); без дальнейшего отбора.",
+  "source_event_column": "delta",
+  "source_event_coding": "1 — событие, 0 — правое цензурирование",
+  "transformation": "time=time; censored=1-delta; стабильная сортировка по времени без округления",
+  "project_coding": "0 — событие (отказ), 1 — правое цензурирование",
+  "event": "Смерть пациента с опухолью языка; диплоидный ДНК-профиль",
+  "time_unit": "недели",
+  "n": 28,
+  "n_events": 22,
+  "n_censored": 6,
+  "censoring_fraction": 0.21428571428571427,
+  "observation_end": 231.0,
+  "package_license": "KMsurv: GPL (>=3), по DESCRIPTION; отдельные права на первичные данные не установлены.",
+  "limitations": [
+    "Независимость/неинформативность цензурирования принята для расчёта, но не доказана документацией набора.",
+    "Первичная публикация и опубликованные KM/Гринвуд именно для этого набора полностью не сверены.",
+    "Пакетная лицензия не объявляется отдельным разрешением правообладателя первичных данных."
+  ]
+}

@@ -1,0 +1,19 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+.mplconfig/
+out/report-build-tools/
+
+# Локальные настройки и вспомогательные материалы.
+/.pi-lsp.json
+/*.rar
+/Agamirov_stat_short.pdf
+/лаба1-пример/
+/report/sources/
+/out/source-check-*/
+/out/baseline-post-consultation/source_snapshot.zip
+/report/coursework_draft_v[1-4].*
+/report/coursework_draft_v[1-4]_stats.json
